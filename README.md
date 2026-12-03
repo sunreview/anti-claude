@@ -133,6 +133,20 @@ Anthropic 封号通常不是因为"你用得多"，而是账号的**风险评分
 具体可以查看 [Claude 账号 防封 / 自建代理全流程](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn)
 
 
+## 📚 Claude 防封与订阅实战系列指南（全套互链）
+
+如果你希望搭建更完整的 Claude 防封环境，或获取稳定的免 KYC 独享账号，推荐配合以下实战指南一起阅读：
+
+| 专题方向 | 开源仓库 / 入口 | 核心亮点 |
+| :--- | :--- | :--- |
+| 🚀 **2026 美国独立 VPS 跑 Claude Code** | [anti-ban-claude-code-vps-guide](https://github.com/sunreview/anti-ban-claude-code-vps-guide) | Mac + 美国独立 VPS 部署 Claude Code 全流程（IP 体检 / 按需桌面授权 / VS Code Remote-SSH / 文件同步） |
+| 🌐 **自建防封代理全流程** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge 配置 + DNS 防泄露（含 Claude Code Skill） |
+| 🔌 **固定出口 + CLIProxyAPI** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | 固定出口在服务器授权 Claude Pro，Mac 本地 Claude Code 接入 CLIProxyAPI 架构与排障 |
+| 💳 **免 KYC 成品号购买与使用** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub 官网](https://oksub.net/claude) | 2026 免 KYC Claude Pro / Max 5x 成品号获取与安全登录指南（支持 Claude Code） |
+| 📱 **iPhone 内购订阅方案** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的美区 App Store 礼品卡订阅 ChatGPT / Claude 实战指南 |
+
+👉 **免 KYC Claude Pro / Max 5x 独享成品号直达**：[https://oksub.net/claude](https://oksub.net/claude)
+
 ## 贡献
 
 本指南依赖真实经验。如果你有自己的防封或踩坑经历，欢迎提
