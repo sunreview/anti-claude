@@ -161,11 +161,12 @@ Issue 或 PR 补充，让这份指南持续更新。
 
 | 生态 | 专题教程 | 开源仓库 | 核心亮点 |
 | :--- | :--- | :--- | :--- |
+| ChatGPT | 🚀 **GPT-6.3 Astra 深度评测（2026 实测）** | [gpt-6-3-astra-review](https://github.com/sunreview/gpt-6-3-astra-review) | 对比 6.2、Claude 与 Gemini 4：原生音视频、3 倍额度、真实翻车点与选购建议 |
 | Gemini | 🪐 **Gemini 充值 & Antigravity（反重力）指南** | [google-antigravity-guide](https://github.com/sunreview/google-antigravity-guide) | 美区谷歌账号（¥12 自动发货）+ 手机自拍一次过反重力验证 + Google AI Pro / Ultra 免密码开通 |
 | ChatGPT | 💬 **ChatGPT Plus / Pro 充值总指南** | [ChatGPT-Plus-Recharge-Guide](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide) | ChatGPT Plus（¥139）/ Pro 100（卡付 ¥689 · iOS 可覆盖 ¥710）/ Pro 200 国内免密码开通 |
 | ChatGPT | 📖 **ChatGPT Plus 实拍图文教程** | [oksub-chatgpt-plus-recharge-guide](https://github.com/sunreview/oksub-chatgpt-plus-recharge-guide) | 支付宝 / 微信 0% 手续费，session 免密码自助充值全步骤 + 安全性解答 |
 | ChatGPT | 🆕 **ChatGPT 官网免费注册教程** | [chatgpt-register-guide](https://github.com/sunreview/chatgpt-register-guide) | 免海外手机号，QQ / Gmail 邮箱 2 分钟注册 + 年龄验证与两步验证设置 |
-| ChatGPT | 🧠 **GPT-6 Astra 使用与选型指南** | [gpt-6-astra-guide](https://github.com/sunreview/gpt-6-astra-guide) | GPT-6.2 Astra 与 Sol 区别、推理强度设置与 Plus / Pro 额度对比 |
+| ChatGPT | 🧠 **GPT-6 Astra 使用与操作指南** | [gpt-6-astra-guide](https://github.com/sunreview/gpt-6-astra-guide) | 工作模式入口、推理强度滑块调节与 Codex CLI 基础配置 |
 | ChatGPT | 🎨 **ChatGPT 生图教程与提示词大全** | [chatgpt-image-guide](https://github.com/sunreview/chatgpt-image-guide) | GPT Image 实测效果、透明背景贴纸与高颜值提示词模板 |
 | ChatGPT | 📚 **ChatGPT 中文教程合集索引** | [oksub-chatgpt-guides](https://github.com/sunreview/oksub-chatgpt-guides) | 一站直达 ChatGPT 注册、Plus/Pro 充值、GPT-6 Astra 与生图全套教程 |
 | Claude | 🤖 **Claude Pro / Max / Claude Code 成品号** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) | 美区免 KYC 实名独享成品号（实体卡渠道），支持微信/支付宝与 Claude Code |
